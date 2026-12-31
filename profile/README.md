@@ -24,5 +24,3 @@ checks your calendars, holds the time and sends the invitation.
 
 Questions or trouble? Write to [hello@askforatime.com](mailto:hello@askforatime.com), and a person will
 answer. There are [answers to common questions](https://askforatime.com/guides/questions/), too.
-
-Ask for a time is made by Novak Web Solutions, LLC, in Texas.
