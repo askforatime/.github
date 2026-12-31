@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://askforatime.com"><img src="banner.svg" width="100%" alt="Tim, a round yellow clock, waving beside the words: ask for a time. Need a time? Ask Tim."></a>
+  <a href="https://askforatime.com"><img src="https://raw.githubusercontent.com/askforatime/.github/main/profile/banner.png" width="100%" alt="Tim, a round yellow clock, waving beside the words: ask for a time. Need a time? Ask Tim."></a>
 </p>
 
 **Ask for a time is an open-source booking link for people and for their AI assistants.** Share one
